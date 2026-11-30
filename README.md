@@ -2,6 +2,16 @@
 Eulers Gammafunktion und die Fakultaet um deren Zusammenhang besser zu verstehen. Dazu verwendet dieses Python
 Programm die Gammafunktion aus `math` und eine Näherung nach der von Leonhard Euler entdeckten Formel für die Gammafunktion mit wählbarer Iterationszahl.
 
+## Start unter Linux
+
+`runOnLinux.sh` starten und im Menü die Bessel-, Gamma- oder Zetafunktion auswählen:
+
+```sh
+bash runOnLinux.sh
+```
+
+Zusätzliche Kommandozeilenparameter werden an das ausgewählte Python-Skript weitergegeben.
+
 # Zetafunktion
 
 `zetafunktion.py` zeigt die Riemannsche Zetafunktion ζ(s) in der komplexen
