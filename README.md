@@ -15,7 +15,7 @@ zur Gammafunktion. Markiert sind der kritische Streifen (0 < Re(s) < 1),
 die kritische Linie Re(s) = 1/2, die Polstelle bei s = 1, die trivialen
 Nullstellen bei -2, -4, ... sowie die ersten nicht-trivialen Nullstellen.
 
-## Besselfunktion
+# Besselfunktion
 
 `besselfunktion.py` berechnet die Besselfunktionen erster Art J_n(x) komplett
 selbst – ohne `math`, `numpy` oder `scipy` (matplotlib dient nur zum Zeichnen).
