@@ -15,6 +15,25 @@ zur Gammafunktion. Markiert sind der kritische Streifen (0 < Re(s) < 1),
 die kritische Linie Re(s) = 1/2, die Polstelle bei s = 1, die trivialen
 Nullstellen bei -2, -4, ... sowie die ersten nicht-trivialen Nullstellen.
 
+## Besselfunktion
+
+`besselfunktion.py` berechnet die Besselfunktionen erster Art J_n(x) komplett
+selbst – ohne `math`, `numpy` oder `scipy` (matplotlib dient nur zum Zeichnen).
+Sinus und Kosinus werden über ihre Taylorreihen berechnet, J_n(x) auf zwei Wegen:
+
+- Potenzreihe: J_n(x) = Σ (-1)^k / (k! (n+k)!) · (x/2)^(2k+n)
+- Bessels Integral: J_n(x) = (1/π) ∫₀^π cos(nτ - x·sin τ) dτ (Trapezregel)
+
+```sh
+python besselfunktion.py 5 0     # J_0(5) mit beiden Verfahren
+python besselfunktion.py k 3     # Graph von J_0 bis J_3
+```
+
+Fehlen Parameter, fragt das Programm danach. Der Graph zeigt J_0 bis J_n
+für 0 ≤ x ≤ 20 als Kurven (Reihe), Kontrollpunkte aus dem Integral und die per
+Bisektion gefundenen Nullstellen. Darunter wird veranschaulicht, dass J_n(x)
+der Mittelwert des Integranden cos(nτ - x·sin τ) über [0, π] ist.
+
 ## Verwendung von gammafunktion.py
 
 Die Fakultät kann mit einer Zahl als Kommandozeilenparameter berechnet werden:
