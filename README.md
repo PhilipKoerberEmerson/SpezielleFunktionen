@@ -61,3 +61,20 @@ y-Bereichs werden nicht angezeigt, aber nicht verändert.
 
 Negative nicht ganzzahlige Werte können ebenfalls eingegeben werden;
 an den Polstellen ist die Berechnung nicht definiert.
+
+## Zetafunktion
+
+`zetafunktion.py` zeigt die Riemannsche Zetafunktion ζ(s) in der komplexen
+Ebene (Re(s) von -10 bis 4, Im(s) von -30 bis 30) als Phasen-Betrags-Färbung:
+Der Farbton gibt die Phase an, die Helligkeit und Höhenlinien den Betrag.
+
+```sh
+python zetafunktion.py
+```
+
+Für Re(s) ≥ 1/2 wird ζ(s) über die Dirichletsche Etafunktion berechnet,
+für Re(s) < 1/2 über die Funktionalgleichung. Dabei wird die Gammafunktion
+mit der Lanczos-Näherung ausgewertet – hier zeigt sich wieder der Bezug
+zur Gammafunktion. Markiert sind der kritische Streifen (0 < Re(s) < 1),
+die kritische Linie Re(s) = 1/2, die Polstelle bei s = 1, die trivialen
+Nullstellen bei -2, -4, ... sowie die ersten nicht-trivialen Nullstellen.
