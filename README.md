@@ -2,7 +2,7 @@
 Eulers Gammafunktion und die Fakultaet um deren Zusammenhang besser zu verstehen. Dazu verwendet dieses Python
 Programm die Gammafunktion aus `math` und eine Näherung nach der von Leonhard Euler entdeckten Formel für die Gammafunktion mit wählbarer Iterationszahl.
 
-## Zetafunktion
+# Zetafunktion
 
 `zetafunktion.py` zeigt die Riemannsche Zetafunktion ζ(s) in der komplexen
 Ebene (Re(s) von -10 bis 4, Im(s) von -30 bis 30) als Phasen-Betrags-Färbung:
