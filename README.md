@@ -2,6 +2,10 @@
 Eulers Gammafunktion und die Fakultaet um deren Zusammenhang besser zu verstehen. Dazu verwendet dieses Python
 Programm die Gammafunktion aus `math` und eine Näherung nach der von Leonhard Euler entdeckten Formel für die Gammafunktion mit wählbarer Iterationszahl.
 
+$$ \Gamma(z)=\int_{0}^{\infty} t^{\,z-1} e^{-t}\,dt $$
+
+$$ \Gamma(n)=(n-1)! $$
+
 ## Start unter Linux
 
 `runOnLinux.sh` starten und im Menü die Bessel-, Gamma-, Zeta- oder Gaußfunktion auswählen:
@@ -17,6 +21,8 @@ Zusätzliche Kommandozeilenparameter werden an das ausgewählte Python-Skript we
 `zetafunktion.py` zeigt die Riemannsche Zetafunktion ζ(s) in der komplexen
 Ebene (Re(s) von -10 bis 4, Im(s) von -30 bis 30) als Phasen-Betrags-Färbung:
 Der Farbton gibt die Phase an, die Helligkeit und Höhenlinien den Betrag.
+
+$$ \zeta(z) = \sum_{n=1}^{\infty} \frac{1}{n^z}, \qquad \text{mit } z \in \mathbb{C},\ \Re(z) > 1 $$
 
 Für Re(s) ≥ 1/2 wird ζ(s) über die Dirichletsche Etafunktion berechnet,
 für Re(s) < 1/2 über die Funktionalgleichung. Dabei wird die Gammafunktion
@@ -48,7 +54,11 @@ die Wendepunkte bei μ ± σ und schattiert die Bereiche μ ± 1σ, 2σ, 3σ
 
 # Besselfunktion
 
-`besselfunktion.py` berechnet die Besselfunktionen erster Art J_n(x) komplett
+`besselfunktion.py` berechnet die Besselfunktionen erster Art J_n(x)
+
+$$ J_\nu(x) = \sum_{r=0}^{\infty} \frac{(-1)^r} {\Gamma(\nu+r+1)\,r!} \left(\frac{x}{2}\right)^{2r+\nu} $$
+
+ komplett
 selbst – ohne `math`, `numpy` oder `scipy` (matplotlib dient nur zum Zeichnen).
 Sinus und Kosinus werden über ihre Taylorreihen berechnet, J_n(x) auf zwei Wegen:
 
