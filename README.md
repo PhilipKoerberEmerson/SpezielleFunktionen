@@ -32,6 +32,10 @@ Nullstellen bei -2, -4, ... sowie die ersten nicht-trivialen Nullstellen.
 
 $$f(x) = \frac{1}{\sigma\sqrt{2\pi}} \exp\left(-\frac{1}{2}\left(\frac{x-\mu}{\sigma}\right)^2\right)$$
 
+bzw.
+
+$$f(x) = \frac{1}{\sigma\sqrt{2\pi}} \cdot e^{-\frac{(x-\mu)^2}{2\sigma^2}}$$
+
 ```sh
 python gaussfunktion.py          # fragt nach μ und σ (Standard: 0 und 1)
 python gaussfunktion.py 2 0.5    # μ = 2, σ = 0.5
