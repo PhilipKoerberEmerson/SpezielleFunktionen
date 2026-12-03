@@ -7,13 +7,15 @@ while true; do
     echo "1) Besselfunktion"
     echo "2) Gammafunktion"
     echo "3) Zetafunktion"
-    read -r -p "Auswahl (1-3): " auswahl || exit 1
+    echo "4) Gaußfunktion (Normalverteilung)"
+    read -r -p "Auswahl (1-4): " auswahl || exit 1
 
     case "$auswahl" in
         1) skript="besselfunktion.py"; break ;;
         2) skript="gammafunktion.py"; break ;;
         3) skript="zetafunktion.py"; break ;;
-        *) echo "Ungültige Auswahl. Bitte 1, 2 oder 3 eingeben." >&2 ;;
+        4) skript="gaussfunktion.py"; break ;;
+        *) echo "Ungültige Auswahl. Bitte 1, 2, 3 oder 4 eingeben." >&2 ;;
     esac
 done
 

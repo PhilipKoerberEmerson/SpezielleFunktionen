@@ -4,7 +4,7 @@ Programm die Gammafunktion aus `math` und eine Näherung nach der von Leonhard E
 
 ## Start unter Linux
 
-`runOnLinux.sh` starten und im Menü die Bessel-, Gamma- oder Zetafunktion auswählen:
+`runOnLinux.sh` starten und im Menü die Bessel-, Gamma-, Zeta- oder Gaußfunktion auswählen:
 
 ```sh
 bash runOnLinux.sh
@@ -24,6 +24,23 @@ mit der Lanczos-Näherung ausgewertet – hier zeigt sich wieder der Bezug
 zur Gammafunktion. Markiert sind der kritische Streifen (0 < Re(s) < 1),
 die kritische Linie Re(s) = 1/2, die Polstelle bei s = 1, die trivialen
 Nullstellen bei -2, -4, ... sowie die ersten nicht-trivialen Nullstellen.
+
+# Gaußfunktion
+
+`gaussfunktion.py` berechnet und zeichnet die Dichtefunktion der Normalverteilung
+(Gaußsche Glockenkurve):
+
+$$f(x) = \frac{1}{\sigma\sqrt{2\pi}} \exp\left(-\frac{1}{2}\left(\frac{x-\mu}{\sigma}\right)^2\right)$$
+
+```sh
+python gaussfunktion.py          # fragt nach μ und σ (Standard: 0 und 1)
+python gaussfunktion.py 2 0.5    # μ = 2, σ = 0.5
+```
+
+Ausgegeben werden f(μ) (das Maximum) sowie f(μ ± σ), f(μ ± 2σ) und f(μ ± 3σ).
+Der Graph zeigt die Kurve im Bereich μ ± 4σ, markiert den Erwartungswert,
+die Wendepunkte bei μ ± σ und schattiert die Bereiche μ ± 1σ, 2σ, 3σ
+(ca. 68,3 %, 95,4 % und 99,7 % der Fläche).
 
 # Besselfunktion
 
